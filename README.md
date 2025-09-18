@@ -51,7 +51,7 @@ This will:
 - Kill any existing processes on ports 3018, 3019, 4018, 4019
 - Start all services in the correct order
 - Wait for each service to be ready
-- Display all URLs and log locations
+- Display all URLs
 - Handle cleanup on Ctrl+C
 
 ### Option 2: Manual Setup
@@ -77,7 +77,7 @@ The `dev.sh` script provides:
 - **Automatic cleanup**: Kills existing processes on all used ports
 - **Service health checks**: Waits for each service to be ready
 - **Colored output**: Easy-to-read status messages
-- **Log management**: Redirects logs to `logs/` directory
+- **Process management**: Manages all service processes
 - **Graceful shutdown**: Handles Ctrl+C to stop all services
 - **Error handling**: Stops on failures with clear error messages
 
@@ -125,14 +125,9 @@ If you get "address already in use" errors:
 - Check browser console for detailed error messages
 - Verify remoteEntry.js files are accessible
 
-### Logs
+### Service Status
 
-Check the `logs/` directory for detailed service logs:
-
-- `logs/remote18.log`
-- `logs/remote19.log`
-- `logs/host18.log`
-- `logs/host19.log`
+Check the terminal output for service status and any error messages. Each service runs in the foreground and displays its own logs.
 
 ## Architecture Benefits
 
