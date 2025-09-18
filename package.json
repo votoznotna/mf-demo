@@ -1,0 +1,19 @@
+{
+  "name": "mf-demo",
+  "version": "1.0.0",
+  "description": "Module Federation Demo with React 18 & 19",
+  "private": true,
+  "scripts": {
+    "install:all": "npm install && cd host18 && npm install && cd ../host19 && npm install && cd ../remote18 && npm install && cd ../remote19 && npm install",
+    "dev": "./dev.sh",
+    "clean": "pkill -f 'webpack serve' || true && lsof -ti:3001,3002,3003,3004 | xargs kill -9 2>/dev/null || true"
+  },
+  "keywords": [
+    "module-federation",
+    "react",
+    "microfrontends",
+    "webpack"
+  ],
+  "author": "",
+  "license": "MIT"
+}
